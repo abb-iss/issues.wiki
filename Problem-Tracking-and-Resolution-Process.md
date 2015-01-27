@@ -35,7 +35,9 @@ To close other issues (or close bugs without fixes):
 
 1. Enter a description of the resolution in the GitHub issues list
 1. Add an appropriate label to the issue for status other than fixed:
+
 * Duplicate – when this is a duplicate of another issue
 * Invalid – when the issue is not a problem or reflects design intent
 * Wontfix – when we decide not to fix the issue
+
 1. Close the issue
