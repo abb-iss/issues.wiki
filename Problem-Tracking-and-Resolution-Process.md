@@ -1,9 +1,9 @@
 We manage identified problems with software, hardware, and process with GitHub issues on this GitHub project https://github.com/abb-iss/issues
 
 ## Issue workflow has three phases:
-1. [[Report a Problem|Report-a-Problem]] – where we or someone else creates a record for the issue in GitHub 
-1. Triage – where we determine the intended way to resolve the issue and who should resolve it 
-1. Resolution – where we describe the resolution and close the issue 
+1. [[Report a Problem|Report-a-Problem]] – someone creates a record for the issue in GitHub 
+1. Triage – determine the intended way to resolve the issue and who should resolve it 
+1. Resolution – describe the resolution and close the issue 
 
 Team members who originate issues can more it through 
 ***
@@ -12,9 +12,10 @@ Team members who originate issues can more it through
 Once you have identified a problem, proceed with the following: 
 
 1. (Optional) Discuss the problem with an appropriate team member responsible for the thing
-1. Decide whether to [[create an issue|https://github.com/abb-iss/issues/issues/new]] for it (when in doubt create an issue) on the issues list 
+1. Decide whether to [[report a problem|Report-a-Problem]] for it (when in doubt report it) on the issues list 
 
 ## Triage
+The person responsible for the issue repository will review the issues at least daily and do the following:
 
 1. Assign a priority (perhaps discussing with the originator and/or project lead
 1. Tag the issue with one of the labels starting with p- for the thing that is the source of the issue
@@ -33,7 +34,7 @@ For bugs that are fixed:
 
 To close other issues (or close bugs without fixes):
 
-1. Discuss with the originator the resolution status or reason the bug won't be fixed
+1. Discuss the resolution status or reason the bug won't be fixed with the originator 
 1. Enter a description of the resolution in the GitHub issues list
 1. Add an appropriate label to the issue for status other than fixed:
 
