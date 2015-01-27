@@ -33,6 +33,7 @@ For bugs that are fixed:
 
 To close other issues (or close bugs without fixes):
 
+1. Discuss with the originator the resolution status or reason the bug won't be fixed
 1. Enter a description of the resolution in the GitHub issues list
 1. Add an appropriate label to the issue for status other than fixed:
 
@@ -40,4 +41,4 @@ To close other issues (or close bugs without fixes):
 * Invalid – when the issue is not a problem or reflects design intent
 * Wontfix – when we decide not to fix the issue
 
-3.  Close the issue
+Finally, Close the issue
