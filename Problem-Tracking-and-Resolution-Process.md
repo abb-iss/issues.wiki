@@ -28,10 +28,11 @@ For bugs that are fixed:
 1. When you commit the fix, reference the issue in GitHub. If the issue is on the public issues list, reference it in your commit message like “fixes abb-iss/issues#1” where 1 is whatever issue number you have. 
 1. Enter a description of the resolution in the GitHub issues list
 1. After release of the fix to users, update the issue to closed
+
 To close other issues (or close bugs without fixes)
 1. Enter a description of the resolution in the GitHub issues list
 1. Add an appropriate label to the issue for status other than fixed:
-1.1. Duplicate – when this is a duplicate of another issue
-1.1. Invalid – when the issue is not a problem or reflects design intent
-1.1. Wontfix – when we decide not to fix the issue
+* Duplicate – when this is a duplicate of another issue
+* Invalid – when the issue is not a problem or reflects design intent
+* Wontfix – when we decide not to fix the issue
 1. Close the issue
