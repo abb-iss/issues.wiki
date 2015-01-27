@@ -1,5 +1,7 @@
 We manage identified problems with software, hardware, and process with GitHub issues on this GitHub project https://github.com/abb-iss/issues
 
+Historically, we tracked bugs in Pivotal Tracker. Henceforth all bugs should be reported and tracked only in this GitHub project.
+
 ## Issue workflow has three phases:
 1. [[Report a Problem|Report-a-Problem]] – someone creates a record for the issue in GitHub 
 1. Triage – determine the intended way to resolve the issue and who should resolve it 
