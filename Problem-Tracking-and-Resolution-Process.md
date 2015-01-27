@@ -9,7 +9,8 @@ Team members who originate issues can more it through
 ***
 
 ## Record the Problem
-Once you have identified a problem, proceed with the following:
+Once you have identified a problem, proceed with the following: 
+
 1. (Optional) Discuss the problem with an appropriate team member responsible for the thing
 1. Decide whether to create an issue for it (when in doubt create an issue) on the issues list 
 
@@ -25,11 +26,13 @@ Once you have identified a problem, proceed with the following:
 ## Issue Resolution
 
 For bugs that are fixed:
+
 1. When you commit the fix, reference the issue in GitHub. If the issue is on the public issues list, reference it in your commit message like “fixes abb-iss/issues#1” where 1 is whatever issue number you have. 
 1. Enter a description of the resolution in the GitHub issues list
 1. After release of the fix to users, update the issue to closed
 
-To close other issues (or close bugs without fixes)
+To close other issues (or close bugs without fixes):
+
 1. Enter a description of the resolution in the GitHub issues list
 1. Add an appropriate label to the issue for status other than fixed:
 * Duplicate – when this is a duplicate of another issue
