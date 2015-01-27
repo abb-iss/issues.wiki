@@ -5,14 +5,14 @@ We manage identified problems with software, hardware, and process with GitHub i
 1. Triage – determine the intended way to resolve the issue and who should resolve it 
 1. Resolution – describe the resolution and close the issue 
 
-Team members who originate issues can more it through 
+Team members who originate issues can progress it through Report the Problem and Triage phases if they wish.
 ***
 
 ## Report the Problem
 Once you have identified a problem, proceed with the following: 
 
 1. (Optional) Discuss the problem with an appropriate team member responsible for the thing
-1. Decide whether to [[report a problem|Report-a-Problem]] for it (when in doubt report it) on the issues list 
+1. Decide whether to [[create an issue|Report-a-Problem]] for it (when in doubt report it) on the issues list 
 
 ## Triage
 The person responsible for the issue repository will review the issues at least daily and do the following:
@@ -24,9 +24,9 @@ The person responsible for the issue repository will review the issues at least 
 1. Discuss the issue with an appropriate team member who could address it and assign it to them once they agree to work on it
 1. Respond to the originator that the issue has been assigned to a team member for resolution
 
-## Issue Resolution
+## Resolution
 
-For bugs that are fixed:
+For bug issues that are fixed:
 
 1. When you commit the fix, reference the issue in GitHub. If the issue is on the public issues list, reference it in your commit message like “fixes abb-iss/issues#1” where 1 is whatever issue number you have. 
 1. Enter a description of the resolution in the GitHub issues list
