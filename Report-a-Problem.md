@@ -19,4 +19,4 @@ Other type of problem:
 * Expected resolution time frame
 
 
-A member of the team will respond to your issue within a day during normal US working days in the US and we will work to resolve the issue to your satisfaction.
+A member of the team will respond to your issue within a day during normal USA working days and we will work to resolve the issue to your satisfaction.
