@@ -8,11 +8,11 @@ We manage identified problems with software, hardware, and process with GitHub i
 Team members who originate issues can more it through 
 ***
 
-## Record the Problem
+## Report the Problem
 Once you have identified a problem, proceed with the following: 
 
 1. (Optional) Discuss the problem with an appropriate team member responsible for the thing
-1. Decide whether to create an issue for it (when in doubt create an issue) on the issues list 
+1. Decide whether to [[create an issue|https://github.com/abb-iss/issues/issues/new]] for it (when in doubt create an issue) on the issues list 
 
 ## Triage
 
