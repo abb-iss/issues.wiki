@@ -1,4 +1,4 @@
-We manage identified problems with software, hardware, and process with GitHub issues on this GitHub project https://github.com/abb-iss/issues
+We manage identified problems with software, hardware, and process with GitHub issues on this GitHub project https://github.com/abb-iss/issues/issues
 
 Historically, we tracked bugs in Pivotal Tracker; henceforth, all bugs should be reported and tracked only in this GitHub project.
 
