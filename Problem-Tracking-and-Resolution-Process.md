@@ -40,4 +40,4 @@ To close other issues (or close bugs without fixes):
 * Invalid – when the issue is not a problem or reflects design intent
 * Wontfix – when we decide not to fix the issue
 
-3. Close the issue
+3.  Close the issue
