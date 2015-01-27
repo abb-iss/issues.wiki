@@ -1,4 +1,4 @@
-Once you have identified a problem with software supported by ABB SWE group, hardware, or a process; please proceed to create a new issue in our issues list [[Create a New Issue|https://github.com/abb-iss/issues/issues/new]]
+Once you have identified a problem with software supported by ABB SWE group, hardware, or a process; please proceed to [[create a new issue|https://github.com/abb-iss/issues/issues/new]] in our issues list 
 
 Issues should contain the following information:
 
