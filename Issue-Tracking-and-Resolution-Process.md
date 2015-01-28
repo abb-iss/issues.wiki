@@ -19,11 +19,11 @@ Once you have identified a problem, proceed with the following:
 ## Triage
 The person responsible for the issue repository will review the issues at least daily and do the following:
 
-1. Assign a priority (perhaps discussing with the originator and/or project lead
 1. Tag the issue with one of the labels starting with p- for the thing that is the source of the issue
 1. Apply any other appropriate label (e.g. “bug”)
 1. Check with the originator if there are any unclear aspects of the issue
 1. Discuss the issue with an appropriate team member who could address it and assign it to them once they agree to work on it
+1. Assign a target milestone (if applicable) for the fix
 1. Respond to the originator that the issue has been assigned to a team member for resolution
 
 ## Resolution
